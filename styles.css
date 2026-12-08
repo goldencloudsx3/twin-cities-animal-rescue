@@ -1,45 +1,229 @@
+/* Mobile first. Two families: Avenir Next for text, Georgia for headings.
+   Four colors: ink #1A1A1A, cream #F7FBF8, teal #0F7A64, mint #D8F6EE. */
+
 body {
-  font-family: Georgia, serif;
-  line-height: 1.5;
   margin: 0;
-  color: #1c2b24;
-  background: #f7f4ee;
+  font-family: "Avenir Next", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: #1A1A1A;
+  background: #F7FBF8;
 }
 
-header, main, footer {
-  max-width: 40rem;
-  margin: 0 auto;
-  padding: 1rem;
+header,
+main,
+footer {
+  padding: 1rem 1.1rem;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: #0F7A64;
+  color: #F7FBF8;
+}
+
+header img {
+  width: 4.5rem;
+  height: auto;
+  background: #F7FBF8;
+  padding: 0.35rem;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+  margin: 0 0 0.6rem;
+}
+
+h1 {
+  font-size: 1.8rem;
+}
+
+h2 {
+  font-size: 1.45rem;
+  margin-top: 1.6rem;
+  color: #0F7A64;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-top: 1rem;
+}
+
+a {
+  color: #0F7A64;
+}
+
+header a {
+  color: #F7FBF8;
+  text-decoration: none;
+  font-weight: 600;
 }
 
 nav ul {
   list-style: none;
+  margin: 0;
   padding: 0;
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+main ul,
+main ol {
+  padding-left: 1.2rem;
+}
+
+.stat-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
   gap: 0.75rem;
 }
 
-img, video {
+.stat-list li {
+  background: #D8F6EE;
+  padding: 0.8rem 1rem;
+  font-weight: 600;
+}
+
+img,
+video {
   max-width: 100%;
   height: auto;
 }
 
-.help-button {
-  font: inherit;
-  margin: 0 0.5rem 0.5rem 0;
-  padding: 0.4rem 0.7rem;
-  cursor: pointer;
+figure {
+  margin: 1rem 0;
+  background: #D8F6EE;
+  padding: 0.75rem;
 }
 
-.help-button.is-chosen {
-  background: #1f6b4a;
-  color: #fff;
+figcaption {
+  margin-top: 0.5rem;
+}
+
+#help-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.help-button,
+button[type="submit"] {
+  font: inherit;
+  cursor: pointer;
+  border: 2px solid #0F7A64;
+  background: #F7FBF8;
+  color: #1A1A1A;
+  padding: 0.55rem 0.8rem;
+}
+
+.help-button.is-chosen,
+button[type="submit"] {
+  background: #0F7A64;
+  color: #F7FBF8;
+}
+
+form p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  margin: 0 0 0.9rem;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  width: 100%;
+  max-width: 24rem;
+  padding: 0.45rem;
+  border: 1px solid #0F7A64;
+  background: #F7FBF8;
+  color: #1A1A1A;
+  box-sizing: border-box;
+}
+
+fieldset {
+  border: 1px solid #0F7A64;
+  margin: 0 0 1rem;
+  padding: 0.8rem;
+}
+
+legend {
+  font-family: Georgia, serif;
+  color: #0F7A64;
+  padding: 0 0.3rem;
 }
 
 .field-error {
   display: block;
-  color: #8d1d1d;
-  font-size: 0.95rem;
   min-height: 1.2rem;
+  color: #0F7A64;
+  font-weight: 700;
+}
+
+footer {
+  background: #D8F6EE;
+  margin-top: 2rem;
+}
+
+footer p {
+  max-width: 40rem;
+  margin: 0.3rem auto;
+}
+
+@media (min-width: 800px) {
+  header {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 1rem 2rem;
+  }
+
+  header h1 {
+    flex: 1;
+    margin: 0;
+  }
+
+  nav {
+    flex-basis: 100%;
+  }
+
+  nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+
+  main {
+    max-width: 52rem;
+    padding: 1.25rem 2rem 2rem;
+  }
+
+  .stat-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .stat-list li {
+    flex: 1 1 11rem;
+  }
+
+  #help-choices {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
 }
