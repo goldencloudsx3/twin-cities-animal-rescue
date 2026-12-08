@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact Twin Cities Animal Rescue</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <img src="images/rescue-logo_c.png" alt="Twin Cities Animal Rescue logo with a teal cat face">
+    <h1>Contact the rescue</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Adoption, Foster, and Volunteer</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Volunteer or Foster Form</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Service area</h2>
+    <p>We place pets with people in Minneapolis, St. Paul, and nearby suburbs such as Bloomington, Roseville, and St. Louis Park. Foster homes should be close enough to drive to the office for vet checks.</p>
+    <p>Office: 214 Hope Street, Minneapolis, MN 55404. Phone: (612) 555-0148.</p>
+
+    <h2>Office hours</h2>
+    <ul>
+      <li>Tuesday to Saturday: 11 a.m. to 6 p.m.</li>
+      <li>Sunday: 12 p.m. to 4 p.m.</li>
+      <li>Monday: closed for cleaning and vet drop-off</li>
+    </ul>
+    <p>Adoption visits are by appointment during these hours. Walk-in questions are fine when the door is open.</p>
+
+    <h2>Volunteer or foster interest</h2>
+    <p>Tell us what you want to do. Fields with a required mark must be filled in before the form can be sent. This form does not take payment.</p>
+    <form id="interest-form" action="contact.html" method="post" novalidate>
+      <fieldset>
+        <legend>Your contact information</legend>
+        <p>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required minlength="2" maxlength="40" pattern="[A-Za-z][A-Za-z .'-]{1,39}">
+          <span id="name-error" class="field-error"></span>
+        </p>
+        <p>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <span id="email-error" class="field-error"></span>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>How you want to help</legend>
+        <p>
+          <label for="interest">Interest type</label>
+          <select id="interest" name="interest" required>
+            <option value="">Choose one</option>
+            <option value="volunteer">Volunteer</option>
+            <option value="foster">Foster</option>
+            <option value="adoption">Adoption information</option>
+          </select>
+        </p>
+        <p>
+          <label for="availability">Availability</label>
+          <input type="text" id="availability" name="availability" required minlength="3" maxlength="80" placeholder="Example: Saturday mornings">
+        </p>
+        <p>
+          <label for="experience">Experience with pets</label>
+          <select id="experience" name="experience" required>
+            <option value="">Choose one</option>
+            <option value="none">I have not had a pet</option>
+            <option value="pets">I have had pets at home</option>
+            <option value="rescue">I have fostered or worked with animals</option>
+          </select>
+        </p>
+        <p>
+          <label for="message">Short message</label>
+          <textarea id="message" name="message" rows="4" required minlength="10" maxlength="400"></textarea>
+        </p>
+      </fieldset>
+      <button type="submit">Send my interest form</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Twin Cities Animal Rescue, 214 Hope Street, Minneapolis, MN 55404</p>
+    <p>Office hours: Tuesday to Saturday 11 a.m. to 6 p.m. Sunday 12 p.m. to 4 p.m. Closed Monday.</p>
+    <p>Phone: (612) 555-0148</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

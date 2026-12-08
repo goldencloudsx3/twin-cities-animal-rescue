@@ -1,0 +1,45 @@
+body {
+  font-family: Georgia, serif;
+  line-height: 1.5;
+  margin: 0;
+  color: #1c2b24;
+  background: #f7f4ee;
+}
+
+header, main, footer {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+.help-button {
+  font: inherit;
+  margin: 0 0.5rem 0.5rem 0;
+  padding: 0.4rem 0.7rem;
+  cursor: pointer;
+}
+
+.help-button.is-chosen {
+  background: #1f6b4a;
+  color: #fff;
+}
+
+.field-error {
+  display: block;
+  color: #8d1d1d;
+  font-size: 0.95rem;
+  min-height: 1.2rem;
+}
